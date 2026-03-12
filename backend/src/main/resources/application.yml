@@ -25,3 +25,7 @@ server:
       charset: UTF-8
       enabled: true
       force: true
+
+jwt:
+  secret: FarmGameSecretKeyThatIsAtLeast32BytesLongForHS256
+  expiration: 604800000

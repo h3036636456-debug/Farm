@@ -14,5 +14,7 @@ public interface PlotRepository extends JpaRepository<Plot, Long> {
     Optional<Plot> findByUser_IdAndPlotIndex(Long userId, Integer plotIndex);
 
     List<Plot> findAllByUser_IdAndStatus(Long userId, PlotStatus status);
+
+    List<Plot> findAllByStatus(PlotStatus status);
 }
 
